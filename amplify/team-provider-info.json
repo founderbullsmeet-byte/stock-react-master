@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-socialbyte-dev-68dc0-authRole",
+      "UnauthRoleArn": "arn:aws:iam::211125631326:role/amplify-socialbyte-dev-68dc0-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::211125631326:role/amplify-socialbyte-dev-68dc0-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-socialbyte-dev-68dc0-deployment",
+      "UnauthRoleName": "amplify-socialbyte-dev-68dc0-unauthRole",
+      "StackName": "amplify-socialbyte-dev-68dc0",
+      "StackId": "arn:aws:cloudformation:ap-south-1:211125631326:stack/amplify-socialbyte-dev-68dc0/d1697ed0-c6ef-11ef-9b3a-0a63a182d6f7",
+      "AmplifyAppId": "d42ljgidbcaec"
+    },
+    "categories": {
+      "auth": {
+        "socialbyte16b3f1a9": {}
+      }
+    }
+  }
+}
